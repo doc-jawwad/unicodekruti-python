@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+[project]
+name = "unicodekruti"
+version = "0.1.0"
+description = "Convert Hindi text between Unicode and KrutiDev 010. Free online converter at unicodekruti.com"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "Jawwad Ahmad"}]
+keywords = ["krutidev", "unicode", "hindi", "font-converter", "devanagari"]
+[project.urls]
+Homepage = "https://unicodekruti.com/"
+Source = "https://github.com/doc-jawwad/unicodekruti-python"
+[tool.hatch.build.targets.wheel]
+packages = ["src/unicodekruti"]
